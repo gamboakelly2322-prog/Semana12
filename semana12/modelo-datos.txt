@@ -1,0 +1,19 @@
+MODELO DE DATOS - PETICIÓN EN 3 CLICS
+
+ENTIDAD 1: Causa
+- id: Identificador único (número automático)
+- titulo: Título de la causa (texto)
+- descripcion: Descripción de la causa (texto)
+- fecha_creacion: Fecha de registro (fecha)
+- estado: Activo/Inactivo (texto)
+
+Propósito: Almacena la información de cada petición creada por un ciudadano.
+
+ENTIDAD 2: Apoyo
+- id: Identificador único (número automático)
+- causa_id: ID de la causa relacionada (número)
+- nombre: Nombre del ciudadano apoyante (texto)
+- correo: Correo del apoyante (texto)
+- fecha: Fecha del apoyo (fecha)
+
+Propósito: Registra el apoyo de los ciudadanos a una causa específica.

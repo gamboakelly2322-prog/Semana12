@@ -1,0 +1,21 @@
+AUTOMATIZACIÓN DEL SISTEMA
+
+Evento disparador: Cuando una causa alcanza 3 apoyos registrados.
+
+Automatización con n8n:
+1. El sistema detecta que el conteo de apoyos llega a 3.
+2. n8n ejecuta un workflow que:
+   a) Genera el PDF de la petición.
+   b) Envía el PDF por correo al creador de la causa.
+   c) Envía notificación por Telegram al grupo de la comunidad.
+
+Mensaje de Telegram: 
+'Nueva petición completada: [título de la causa] con [número] apoyos. El PDF ha sido generado y enviado.'
+
+Información que NO debe enviarse por seguridad:
+- Números de cédula
+- Números de teléfono
+- Direcciones exactas
+- Datos bancarios
+- Información sensible de cualquier tipo
+- Correos electrónicos completos (solo dominio)

@@ -1,0 +1,10 @@
+FLUJO DEL SISTEMA - PETICIÓN EN 3 CLICS
+
+1. Un ciudadano crea una nueva causa con título y descripción.
+2. El sistema registra la causa en la base de datos con fecha.
+3. Otros ciudadanos registran su apoyo a la causa.
+4. El sistema cuenta automáticamente los apoyos recibidos.
+5. Cuando la causa tiene 3 o más apoyos, el sistema genera automáticamente un documento PDF formal.
+6. El PDF contiene: título de la causa, descripción, número de apoyos y fecha.
+7. El documento se envía automáticamente al ciudadano creador de la causa.
+8. El sistema envía una notificación por Telegram a todos los apoyantes.

@@ -1,0 +1,9 @@
+REFLEXIÓN SEMANA 12 - APRENDIZAJE DEL CURSO
+
+Durante este curso he aprendido cómo la tecnología puede ser una herramienta poderosa para fortalecer la participación ciudadana. El proyecto 'Petición en 3 Clics' me ha enseñado que no se necesitan sistemas complejos para generar impacto social; con una solución sencilla podemos organizar a una comunidad y dar voz a sus necesidades.
+
+El uso combinado de backend, base de datos y automatización permite crear flujos de trabajo eficientes que antes tomaban días. Aprendí que generar documentos automáticos es clave para formalizar las peticiones ciudadanas.
+
+También entendí la importancia de proteger los datos personales, diseñando sistemas que recopilen solo la información necesaria. La integración con herramientas como n8n y Telegram abre posibilidades para mantener informada a la comunidad en tiempo real.
+
+Finalmente, valoro que la tecnología no es un fin en sí misma, sino un medio para construir participación, transparencia y organización comunitaria.
